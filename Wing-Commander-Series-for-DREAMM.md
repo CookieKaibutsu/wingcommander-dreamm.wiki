@@ -1,6 +1,6 @@
 The following games can be added to DREAMM by adding this pack, but please note that not all are yet playable.
 
-Wing Commander
+[Wing Commander](https://github.com/CookieKaibutsu/wingcommander-dreamm/wiki/Wing-Commander)
 
 Wing Commander II: Vengeance of the Kilrathi
 
