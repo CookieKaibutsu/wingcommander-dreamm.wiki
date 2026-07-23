@@ -1,4 +1,5 @@
 Only the Windows versions of Wing Commander III are currently working.
+This game was released on four CDs.
 
 
 | Release | OS | Media | Notes |
