@@ -26,7 +26,9 @@ The Kilrathi Saga is a five-CD compilation for Windows that includes Wing Comman
 | Wing Commander I and II            |  MS-DOS | CD    | This is the same version as the above Deluxe CD version. |
 | Compilation with Ultima Underworld: The Stygian Abyss   |  MS-DOS | CD    | Working. Does not include the two Special Operations add-ons nor the Speech Pack. Includes the EGA graphics. |
 | The Kilrathi Saga                     |  Windows| CD    | Although the game starts, keyboard input does not work. |
+
 Extras
+
 | Extra | OS | Media | Notes |
 |     :---                                       |     :---      |          :--- | :--- |
 | Speech Pack                          |  MS-DOS | Floppy Disk    | The files are compressed on floppy disk. |
