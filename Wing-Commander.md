@@ -14,7 +14,7 @@ The Kilrathi Saga is a five-CD compilation for Windows that includes Wing Comman
 | Wing Commander & Ultima VI              |  MS-DOS | CD    | Working. No special missions. EGA and Tandy files included |
 | Wing Commander I and II                 |  MS-DOS | CD    | Working. This comprises vF3.1 plus the two secret mission packs |
 | Velocity Mile High Club                 |  MS-DOS | CD    | Working. No special missions. VGA only |
-| Kilrathi Saga version                   |  Windows | CD    | Working |
+| The Kilrathi Saga                       |  Windows | CD    | Working |
 | Secret Missions                         |  DOS | Floppy Disk    | Addon. Working |
 | Secret Missions 2                       |  DOS | Floppy Disk    | Addon. Working |
 | Secret Missions 2 (Deluxe Edition)      |  DOS | Floppy Disk    | Addon. Working |
