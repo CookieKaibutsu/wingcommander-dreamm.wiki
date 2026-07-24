@@ -2,6 +2,11 @@ The graphics files on floppy disk versions are all for VGA mode. When installing
 
 The Kilrathi Saga is a five-CD compilation for Windows that includes Wing Commander, Wing Commander II, and Wing Commander III. The first two games are both included on Disc 1.
 
+The default setting for the MS-DOS versions has been set to 386-SX at 20MHz.
+The available audio options are PC Speaker, AdLib, and Roland MT-32.
+
+The debug option is provided.
+
 | Release | OS | Media | Notes |
 |     :---                                |     :---      |          :--- | :--- |
 | vB2.3                                   |  MS-DOS | Floppy Disk    | |
