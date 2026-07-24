@@ -3,20 +3,25 @@ The graphics files on floppy disk versions are all for VGA mode. When installing
 The Kilrathi Saga is a five-CD compilation for Windows that includes Wing Commander, Wing Commander II, and Wing Commander III. The first two games are both included on Disc 1.
 
 | Release | OS | Media | Notes |
+|     :---                                |     :---      |          :--- | :--- |
+| vB2.3                                   |  MS-DOS | Floppy Disk    | |
+| vB2.6                                   |  MS-DOS | Floppy Disk    |  |
+| vB2.8                                   |  MS-DOS | Floppy Disk    |  |
+| vF3.1                                   |  MS-DOS | Floppy Disk    |  |
+| vF3.2 (Italy)                           |  MS-DOS | Floppy Disk    |  |
+| Deluxe Edition                          |  MS-DOS | Floppy Disk    | Includes the two secret mission packs. |
+| Deluxe CD                               |  MS-DOS | CD    | Includes the two secret mission packs and the VGA, EGA, and Tandy graphics files. |
+| Wing Commander & Ultima VI              |  MS-DOS | CD    | No secret missions. VGA, EGA, and Tandy graphics files included. |
+| Wing Commander I and II                 |  MS-DOS | CD    | Includes the two secret mission packs. VGA only.|
+| Velocity Mile High Club                 |  MS-DOS | CD    | No secret missions. VGA only. |
+| The Kilrathi Saga                       |  Windows | CD    | VGA only. |
+
+Addons and Demos
+| Release | OS | Media | Supported versions |
 |     :---                                       |     :---      |          :--- | :--- |
-| vB2.3                                   |  MS-DOS | Floppy Disk    | Working |
-| vB2.6                                   |  MS-DOS | Floppy Disk    | Working |
-| vB2.8                                   |  MS-DOS | Floppy Disk    | Working |
-| vF3.1                                   |  MS-DOS | Floppy Disk    | Working |
-| vF3.2 (Italy)                           |  MS-DOS | Floppy Disk    | Working |
-| Deluxe Edition                          |  MS-DOS | Floppy Disk    | Working |
-| Deluxe CD                               |  MS-DOS | CD    | Working. Includes the special missions and EGA and Tandy files |
-| Wing Commander & Ultima VI              |  MS-DOS | CD    | Working. No special missions. EGA and Tandy files included |
-| Wing Commander I and II                 |  MS-DOS | CD    | Working. This comprises vF3.1 plus the two secret mission packs |
-| Velocity Mile High Club                 |  MS-DOS | CD    | Working. No special missions. VGA only |
-| The Kilrathi Saga                       |  Windows | CD    | Working |
-| Secret Missions                         |  DOS | Floppy Disk    | Addon. Working |
-| Secret Missions 2                       |  DOS | Floppy Disk    | Addon. Working |
-| Secret Missions 2 (Deluxe Edition)      |  DOS | Floppy Disk    | Addon. Working |
-| Rolling Demo                            |  DOS | Floppy Disk    | Working |
+| Secret Missions                         |  MS-DOS | Floppy Disk    | vB2.3<br>vB2.6<br>vB2.8<br>vF3.1<br>vF3.2<br>Ultima VI |
+| Secret Missions 2                       |  MS-DOS | Floppy Disk    | vB2.3<br>vB2.6<br>vB2.8<br>vF3.1<br>vF3.2<br>Ultima VI|
+| Secret Missions 2 (Deluxe Edition)      |  MS-DOS | Floppy Disk    | vB2.3<br>vB2.6<br>vB2.8<br>vF3.1<br>vF3.2<br>Ultima VI |
+|Secret Missions for the Kilrathi Saga| Windows | Download||
+| Rolling Demo                            |  MS-DOS | Floppy Disk    | 
 
