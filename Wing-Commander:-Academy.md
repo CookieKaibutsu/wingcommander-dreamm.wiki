@@ -1,7 +1,10 @@
-This game was only available for MS-DOS. It was originally sold on floppy disk and later appeared on compilation CDs. The game on those CDs is precisely the same as on floppy disk. For ease of installation, the Velocity Mile High Club compilation is recommended.
+This game was only available for MS-DOS.<br>It was originally sold on floppy disk and later appeared on compilation CDs.<br>The game on those CDs is precisely the same as on floppy disk, and for ease of installation, the CD compilations are recommended.
 
-| Release | Media |  Notes |
-|     :---              |     :---      |          :--- |
-First release     |  Floppy Disk    | Working. |
-Creative Labs' EA Compilation     |  CD|  The installer is not working. |
-Velocity Mile High Club compilation        |  CD |   Working. |
+Supports AdLib, Sound Blaster, and Roland MT-32.
+Debug option available.
+
+| Release | Media |
+|     :---              |     :---      |          
+First release     |  Floppy Disk    | 
+Creative Labs' EA Compilation     |  CD|   
+Velocity Mile High Club 8 compilation        |  CD |  
