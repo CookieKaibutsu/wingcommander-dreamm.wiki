@@ -5,7 +5,7 @@ The Kilrathi Saga is a five-CD compilation for Windows that includes Wing Comman
 The default setting for the MS-DOS versions has been set to 386-SX at 20MHz.
 The available audio options are PC Speaker, AdLib, and Roland MT-32.
 
-The debug option is provided.
+The debug option is provided for MS-DOS versions.
 
 | Release | OS | Media | Notes |
 |     :---                                |     :---      |          :--- | :--- |
@@ -20,13 +20,14 @@ The debug option is provided.
 | Wing Commander I and II                 |  MS-DOS | CD    | Includes the two secret mission packs. VGA only.|
 | Velocity Mile High Club                 |  MS-DOS | CD    | No secret missions. VGA only. |
 | The Kilrathi Saga                       |  Windows | CD    | VGA only. |
+| GOG edition                       |  MS-DOS | Download    | No secret missions. VGA only.|
 
 Addons and Demos
 | Release | OS | Media | Supported versions |
 |     :---                                       |     :---      |          :--- | :--- |
-| Secret Missions                         |  MS-DOS | Floppy Disk    | vB2.3<br>vB2.6<br>vB2.8<br>vF3.1<br>vF3.2<br>Ultima VI |
-| Secret Missions 2                       |  MS-DOS | Floppy Disk    | vB2.3<br>vB2.6<br>vB2.8<br>vF3.1<br>vF3.2<br>Ultima VI|
-| Secret Missions 2 (Deluxe Edition)      |  MS-DOS | Floppy Disk    | vB2.3<br>vB2.6<br>vB2.8<br>vF3.1<br>vF3.2<br>Ultima VI |
+| Secret Missions                         |  MS-DOS | Floppy Disk    | vB2.3<br>vB2.6<br>vB2.8<br>vF3.1<br>vF3.2<br>Ultima VI<br>GOG edition |
+| Secret Missions 2                       |  MS-DOS | Floppy Disk    | vB2.3<br>vB2.6<br>vB2.8<br>vF3.1<br>vF3.2<br>Ultima VI<br>GOG edition|
+| Secret Missions 2 (Deluxe Edition)      |  MS-DOS | Floppy Disk    | vB2.3<br>vB2.6<br>vB2.8<br>vF3.1<br>vF3.2<br>Ultima VI<br>GOG edition |
 |Secret Missions for the Kilrathi Saga| Windows | Download||
 | Rolling Demo                            |  MS-DOS | Floppy Disk    | 
 
