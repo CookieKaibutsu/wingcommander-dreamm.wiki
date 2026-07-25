@@ -6,16 +6,6 @@ The following installations are supported (i.e. these can only be added from an 
 | Wing Commander II v4.0, 7 x 1.4MB, EGA, unpacked|  MS-DOS |  | Installed from Floppy Disk|
 | Wing Commander II v4.0, 7 x 1.4MB, VGA, packed|  MS-DOS |  | Installed from Floppy Disk|
 | Wing Commander II v4.0, 7 x 1.4MB, EGA, packed|  MS-DOS |  | Installed from Floppy Disk|
-| Special Operations, version 1.3, VGA, unpacked|  MS-DOS |  | Installed from Floppy Disk|
-| Special Operations, version 1.3, VGA, packed|  MS-DOS |  | Installed from Floppy Disk|
-| Special Operations, version 1.4, VGA, packed|  MS-DOS |  | Installed from Floppy Disk|
-| Special Operations, version 1.4, VGA, unpacked|  MS-DOS |  | Installed from Floppy Disk|
-| Special Operations, version 1.4, EGA, packed|  MS-DOS |  | Installed from Floppy Disk|
-| Special Operations, version 1.4, EGA, unpacked|  MS-DOS |  | Installed from Floppy Disk|
-| Special Operations 2, VGA, unpacked|  MS-DOS |  | Installed from Floppy Disk|
-| Special Operations 2, VGA, packed|  MS-DOS |  | Installed from Floppy Disk|
-| Special Operations 2, EGA, unpacked|  MS-DOS |  | Installed from Floppy Disk|
-| Special Operations 2, EGA, packed|  MS-DOS |  | Installed from Floppy Disk|
 
 The CD versions of the game do not require the installer program and can be easily added to DREAMM.
 The Kilrathi Saga is a five-CD compilation for Windows that includes Wing Commander, Wing Commander II, and Wing Commander III. The first two games are both included on Disc 1.
@@ -31,5 +21,16 @@ Addons and Demos
 
 | Extra | OS | Media | Notes |
 |     :---                                       |     :---      |          :--- | :--- |
+| Special Operations, version 1.3, VGA, unpacked|  MS-DOS |  | Installed from Floppy Disk|
+| Special Operations, version 1.3, VGA, packed|  MS-DOS |  | Installed from Floppy Disk|
+| Special Operations, version 1.4, VGA, packed|  MS-DOS |  | Installed from Floppy Disk|
+| Special Operations, version 1.4, VGA, unpacked|  MS-DOS |  | Installed from Floppy Disk|
+| Special Operations, version 1.4, EGA, packed|  MS-DOS |  | Installed from Floppy Disk|
+| Special Operations, version 1.4, EGA, unpacked|  MS-DOS |  | Installed from Floppy Disk|
+| Special Operations 2, VGA, unpacked|  MS-DOS |  | Installed from Floppy Disk|
+| Special Operations 2, VGA, packed|  MS-DOS |  | Installed from Floppy Disk|
+| Special Operations 2, EGA, unpacked|  MS-DOS |  | Installed from Floppy Disk|
+| Special Operations 2, EGA, packed|  MS-DOS |  | Installed from Floppy Disk|
+| Special Operations and Special Operations 2 for the Kilrathi Saga|  Windows | Download | |
 | Speech Pack                          |  MS-DOS | Floppy Disk    | The files are compressed on floppy disk. |
 | Rolling Demo                         |  MS-DOS | Floppy Disk    |  |
