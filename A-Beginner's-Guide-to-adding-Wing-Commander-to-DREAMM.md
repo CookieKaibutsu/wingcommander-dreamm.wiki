@@ -12,12 +12,12 @@ As the primary focus was on LucasArts games, it is necessary to first add one of
 You can add a demo from websites such as [The International House of Mojo](https://mixnmojo.com/dreamm-demos/) to get started.
 
 
-In this example, a demo for Day of the Tentacle has been added by dragging the necessary files onto the DREAMM interface.  
 It is possible to add games from disk images, loose files within folders, CD images, and mounted CDs, etc.  
 Large compressed CD images can take a long time to process, so it is recommended to decompress any such images before adding them.  
 
 It is also possible to add your existing games from their respective directories, but please note that saved games will not be transferred.  
 
+In this example, a demo for Day of the Tentacle has been added by dragging the necessary files onto the DREAMM interface. 
 <img width="400" height="320" alt="New Installation" src="https://github.com/user-attachments/assets/0a85aa70-f68e-48d6-9056-bf048934934e" />
 <img width="400" height="320" alt="Day of the Tentacle" src="https://github.com/user-attachments/assets/30062b85-9fb8-432b-a4d2-8a412c7f41b9" />
 
