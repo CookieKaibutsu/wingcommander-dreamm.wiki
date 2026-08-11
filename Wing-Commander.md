@@ -17,7 +17,7 @@ The Deluxe CD is the recommended MS-DOS release, as it includes not only the sec
 The Kilrathi Saga is a five-CD compilation for Windows that includes Wing Commander, Wing Commander II, and Wing Commander III.  The first two games are both included on Disc 1.  
 
 ### Limitations
-You cannot do is install the exact same game twice in different directories like on a real computer.  
+You cannot install the exact same game twice in different directories like on a real computer.  
 The floppy-disk Deluxe Edition's Secret Missions 2 disk has slightly different files from the standard release.  
 Due to technical difficulties, it is not supported at this time. Please use the standard release if updating a floppy disk installation.
 
