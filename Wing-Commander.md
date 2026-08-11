@@ -40,7 +40,7 @@ Addons and Demos
 | Release | OS | Media | Supported versions |
 |     :---                                       |     :---      |          :--- | :--- |
 | Secret Missions                         |  MS-DOS | Floppy Disk    | vB2.3<br>vB2.6<br>vB2.8<br>vF3.1<br>vF3.2<br>Ultima VI<br>GOG edition |
-| Secret Missions 2                       |  MS-DOS | Floppy Disk    | vB2.3<br>vB2.6<br>vB2.8<br>vF3.1<br>vF3.2<br>Ultima VI<br>GOG edition|
+| Secret Missions 2: Crusade              |  MS-DOS | Floppy Disk    | vB2.3<br>vB2.6<br>vB2.8<br>vF3.1<br>vF3.2<br>Ultima VI<br>GOG edition|
 |Secret Missions for the Kilrathi Saga| Windows | Download| Kilrathi Saga |
 | Rolling Demo                            |  MS-DOS | Floppy Disk    | 
 
