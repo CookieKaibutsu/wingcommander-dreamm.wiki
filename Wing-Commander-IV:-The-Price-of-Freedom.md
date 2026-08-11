@@ -1,5 +1,5 @@
 The MS-DOS versions do not work, but they can be updated to use a Windows executable which does.  
-This game was released on six CDs.
+This game was released on six CDs. The DVD release is not yet supported.
 
 | Release | OS |  Notes |
 |     :---              |     :---      |          :--- |
