@@ -1,5 +1,3 @@
-# A Beginner's Guide to adding Wing Commander games to the DREAMM emulator
-
 DREAMM is an emulator for IBM PC-compatible hardware and the FM Towns by [Aaron Giles](https://dreamm.aarongiles.com/).  
 The emulator was originally written to support LucasArts games, but it is now capable of supporting other games.  
 Games can be added to DREAMM by writing .dreamm files in plain text. These files can be compiled into packs and then added to DREAMM via its interface.  
