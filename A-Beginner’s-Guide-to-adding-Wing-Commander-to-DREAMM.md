@@ -46,7 +46,7 @@ To verify the installation, we can add the non-interactive Wing Commander demo. 
 ***
 
 
-Now let's try adding the Deluxe CD release.  
+Now let’s try adding the Deluxe CD release.  
 As shown at the bottom right, DREAMM has found four matches within the data on the CD.  
 This is because DREAMM recognises not only the Deluxe CD edition as a whole but also its constituent parts, i.e. the standard game and its Secret Missions addons.  
 The Deluxe CD edition already includes the Secret Missions addons and so they cannot be added.  
@@ -78,7 +78,7 @@ The three audio options are PC Speaker, AdLib, and Roland MT-32 (if available to
 
 
 The Debug Mode has been added for those who wish to avail of it.  
-Within DREAMM's Advanced menu, there is an option to change the CPU speed.  
+Within DREAMM’s Advanced menu, there is an option to change the CPU speed.  
 The default value for Wing Commander has been set to 20MHz 386SX, but the user can change this if they feel this is unsuitable.  
 
 <img width="400" height="320" alt="Debug" src="https://github.com/user-attachments/assets/ef0bfd6c-93ec-4760-9dbb-c145ae759ad6" />
@@ -87,7 +87,7 @@ The default value for Wing Commander has been set to 20MHz 386SX, but the user c
 ***
 
 
-Now let's look at how to add floppy disk-based games. Adding vB2.6 will result in the following two options.  
+Now let’s look at how to add floppy disk-based games. Adding vB2.6 will result in the following two options.  
 In the first image, we are told that DREAMM has found the installation program and invites us to run it.  
 In the second image, we are told that the VGA version with packed graphics has been found.  This is because all of the necessary files for this version happen to be present on the disks.  It is only if the user wants to either unpack the files or install EGA or Tandy graphics that the installer would have to be run.  
 
@@ -97,7 +97,7 @@ In the second image, we are told that the VGA version with packed graphics has b
 ***
 
 
-Let's look at using the installer to add the unpacked VGA version. The game should be installed to C:\WING, so ensure this is correct.  
+Let’s look at using the installer to add the unpacked VGA version. The game should be installed to C:\WING, so ensure this is correct.  
 Choose _Save Time_ for unpacked graphics.  
 
 <img width="400" height="222" alt="Drive C" src="https://github.com/user-attachments/assets/984d0d90-acbb-4770-96f7-3ccc8d72bb62" />
@@ -106,7 +106,7 @@ Choose _Save Time_ for unpacked graphics.
 ***
 
 
-For the graphics mode, we need to select VGA, but the audio selection doesn't matter in this case.  
+For the graphics mode, we need to select VGA, but the audio selection doesn’t matter in this case.  
 All of the drivers are installed regardless of what is chosen.  
 
 <img width="400" height="222" alt="Select VGA" src="https://github.com/user-attachments/assets/915e61d3-9413-49db-b769-e74580205781" />
@@ -116,8 +116,8 @@ All of the drivers are installed regardless of what is chosen.
 
 
 Once the installer has finished, the game will appear alongside the Deluxe CD.  
-(One quirk of the installation process is that, because the packed VGA version's files are available, DREAMM will automatically install it even if not asked to.)  
-Now let's add the first Secret Missions pack. The pack must be dragged onto the appropriate game for it to match.  
+(One quirk of the installation process is that, because the packed VGA version’s files are available, DREAMM will automatically install it even if not asked to.)  
+Now let’s add the first Secret Missions pack. The pack must be dragged onto the appropriate game for it to match.  
 Click on _Upgrade This Game_ to run the installer.  
 
 <img width="400" height="222" alt="Installer running" src="https://github.com/user-attachments/assets/4f3474c7-e529-48ae-9d5c-d572e6fae620" />
