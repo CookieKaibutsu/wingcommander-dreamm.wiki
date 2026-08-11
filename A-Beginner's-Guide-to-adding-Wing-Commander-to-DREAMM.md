@@ -32,7 +32,7 @@ If successful, you will be told you now have two DREAMMpacks installed.
 <img width="400" height="320" alt="Managing packs" src="https://github.com/user-attachments/assets/c7164832-857a-4611-acff-68df8448a1c0" />
 <img width="400" height="320" alt="Added pack" src="https://github.com/user-attachments/assets/10989c79-69aa-44a8-975d-b054d21c322c" />
   
-To verify the installation, we can add the non-interactive Wing Commander demo. If successful, the demo will appear as shown on the right.  
+To verify the installation, we can add the non-interactive Wing Commander demo. If successful, the demo will appear as shown in the second image.  
   
 <img width="400" height="320" alt="Add the demo" src="https://github.com/user-attachments/assets/f5a15725-070e-4753-88f3-4c629b6d9ec4" />
 <img width="400" height="320" alt="Demo added" src="https://github.com/user-attachments/assets/6c45ec1a-dc74-4489-96af-7bc09dcb9a9e" />
@@ -45,7 +45,7 @@ The Deluxe CD edition already includes the Secret Missions addons and so they ca
 <img width="400" height="320" alt="Finding Secret Missions 2" src="https://github.com/user-attachments/assets/8cc211a8-7c39-4953-86e5-c2cfe45c74d7" />
 
 Now that the Deluxe CD has been added, we can take a look at the options available.  
-Clicking on Main Game / Secret Missions brings up the dialogue box shown on the right.  
+Clicking on Main Game / Secret Missions brings up the dialogue box shown in the second image.  
 Because the Deluxe CD edition includes both Secret Missions packs, both are immediately available together with the option to transfer pilots.  
 <img width="400" height="320" alt="Deluxe CD" src="https://github.com/user-attachments/assets/def21df1-23b3-4bab-bf23-7a2f59cf956d" />
 <img width="400" height="320" alt="Program" src="https://github.com/user-attachments/assets/a729e883-ee1c-45ef-86c7-78afc56b5d86" />
@@ -63,8 +63,8 @@ The default value for Wing Commander has been set to 20MHz 386SX, but the user c
 <img width="400" height="320" alt="Speed" src="https://github.com/user-attachments/assets/8ec738c1-3c12-464a-b7a3-389ddb6f351c" />
 
 Now let's look at how to add floppy disk-based games. Adding vB2.6 will result in the following two options.  
-On the left, we are told that DREAMM has found the installation program and invites us to run it.  
-On the right, we are told that the VGA version with packed graphics has been found.  This is because all of the necessary files for this version happen to be present on the disks.  It is only if the user wants to either unpack the files or install EGA or Tandy graphics that the installer would have to be run.  
+In the first image, we are told that DREAMM has found the installation program and invites us to run it.  
+In the second image, we are told that the VGA version with packed graphics has been found.  This is because all of the necessary files for this version happen to be present on the disks.  It is only if the user wants to either unpack the files or install EGA or Tandy graphics that the installer would have to be run.  
 <img width="400" height="320" alt="Floppy disk installer" src="https://github.com/user-attachments/assets/cc2d1368-4b42-4c4b-bcf0-3c4a965bd9b1" />
 <img width="400" height="320" alt="Packed VGA" src="https://github.com/user-attachments/assets/37ff3dd5-f8cb-4e8c-b347-a9838faeef8a" />
 
