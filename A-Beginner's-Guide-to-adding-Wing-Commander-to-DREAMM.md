@@ -42,6 +42,8 @@ To verify the installation, we can add the non-interactive Wing Commander demo. 
 <img width="400" height="320" alt="Add the demo" src="https://github.com/user-attachments/assets/f5a15725-070e-4753-88f3-4c629b6d9ec4" />
 <img width="400" height="320" alt="Demo added" src="https://github.com/user-attachments/assets/6c45ec1a-dc74-4489-96af-7bc09dcb9a9e" />
 
+***
+
 
 Now let's try adding the Deluxe CD release.  
 As shown at the bottom right, DREAMM has found four matches within the data on the CD.  
