@@ -18,8 +18,8 @@ Large compressed CD images can take a long time to process, so it is recommended
 
 It is also possible to add your existing games from their respective directories, but please note that saved games will not be transferred.  
 
-<img width="500" height="399" alt="New Installation" src="https://github.com/user-attachments/assets/0a85aa70-f68e-48d6-9056-bf048934934e" />
-<img width="500" height="399" alt="Day of the Tentacle" src="https://github.com/user-attachments/assets/30062b85-9fb8-432b-a4d2-8a412c7f41b9" />
+<img width="400" height="320" alt="New Installation" src="https://github.com/user-attachments/assets/0a85aa70-f68e-48d6-9056-bf048934934e" />
+<img width="400" height="320" alt="Day of the Tentacle" src="https://github.com/user-attachments/assets/30062b85-9fb8-432b-a4d2-8a412c7f41b9" />
 
 
 Having added a LucasArts demo, we can now add the Wing Commander Series pack. 
