@@ -5,7 +5,7 @@ Please see the entry for Wing Commander as much of the same applies to Wing Comm
 It is possible to have multiple releases of the game installed at the same time.  
 Furthermore, if you upgrade a version with a Special Operations pack, you can reinstall the original game by itself.  
 The Special Operations and Special Operations 2 packs for both the MS-DOS releases and the Kilrathi Saga (Windows) version can be installed.  
-The ability to transfer pilots from the original game to the Secret Missions has also been added.  
+The ability to transfer pilots from the original game to the Special Operations has also been added.  
 It is possible to edit the insults if the Special Operations packs have been installed.  
 The German-language version is supported.  
 
