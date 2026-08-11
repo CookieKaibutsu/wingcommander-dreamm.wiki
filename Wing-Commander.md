@@ -1,11 +1,25 @@
-The graphics files on floppy disk versions are all for VGA mode. When installing the game, the user can choose EGA or Tandy graphics instead, and the installer then converts the VGA files during installation. Most of the versions on CD include only VGA graphics, and there is no installation required - DREAMM can simply add the necessary files direct from the CD.
+Please see the [beginner's guide](https://github.com/CookieKaibutsu/wingcommander-dreamm/wiki/A-Beginner's-Guide-to-adding-Wing-Commander-to-DREAMM) for more details on adding Wing Commander to DREAMM.
 
-The Kilrathi Saga is a five-CD compilation for Windows that includes Wing Commander, Wing Commander II, and Wing Commander III. The first two games are both included on Disc 1.
+### Features  
+It is possible to have multiple releases of the game installed at the same time.  
+Furthermore, if you upgrade a version with a Secret Missions pack, you can reinstall the original game by itself.  
+The Secret Missions and Secret Missions 2 packs for both the MS-DOS releases and the Kilrathi Saga (Windows) version can be installed.  
+The ability to transfer pilots from the original game to the Secret Missions has also been added.  
 
-The default setting for the MS-DOS versions has been set to 386-SX at 20MHz.
-The available audio options are PC Speaker, AdLib, and Roland MT-32.
 
-The debug option is provided for MS-DOS versions.
+### Graphics Modes
+The graphics files on floppy disk versions are all in VGA mode.  
+When installing the game, the user can choose EGA or Tandy graphics instead, and the installer then converts the VGA files during installation.  
+Most of the versions on CD include only VGA graphics, and there is no installation required - DREAMM can simply add the necessary files direct from the CD.
+
+### Recommendations
+The Deluxe CD is the recommended MS-DOS release, as it includes not only the secret missions but also all three graphics modes.  
+The Kilrathi Saga is a five-CD compilation for Windows that includes Wing Commander, Wing Commander II, and Wing Commander III.  The first two games are both included on Disc 1.  
+
+### Limitations
+You cannot do is install the exact same game twice in different directories like on a real computer.  
+The floppy-disk Deluxe Edition's Secret Missions 2 disk has slightly different files from the standard release.  
+Due to technical difficulties, it is not supported at this time. Please use the standard release if updating a floppy disk installation.
 
 | Release | OS | Media | Notes |
 |     :---                                |     :---      |          :--- | :--- |
@@ -14,11 +28,11 @@ The debug option is provided for MS-DOS versions.
 | vB2.8                                   |  MS-DOS | Floppy Disk    |  |
 | vF3.1                                   |  MS-DOS | Floppy Disk    |  |
 | vF3.2 (Italy)                           |  MS-DOS | Floppy Disk    |  |
-| Deluxe Edition                          |  MS-DOS | Floppy Disk    | Includes the two secret mission packs. |
+| Deluxe Edition (VF3.1)                  |  MS-DOS | Floppy Disk    | Includes the two secret mission packs. |
 | Deluxe CD                               |  MS-DOS | CD    | Includes the two secret mission packs and the VGA, EGA, and Tandy graphics files. |
 | Wing Commander & Ultima VI              |  MS-DOS | CD    | No secret missions. VGA, EGA, and Tandy graphics files included. |
 | Wing Commander I and II                 |  MS-DOS | CD    | Includes the two secret mission packs. VGA only.|
-| Velocity Mile High Club                 |  MS-DOS | CD    | No secret missions. VGA only. |
+| Velocity Mile High Club 8               |  MS-DOS | CD    | No secret missions. VGA only. |
 | The Kilrathi Saga                       |  Windows | CD    | VGA only. |
 | GOG edition                       |  MS-DOS | Download    | No secret missions. VGA only.|
 
@@ -27,7 +41,6 @@ Addons and Demos
 |     :---                                       |     :---      |          :--- | :--- |
 | Secret Missions                         |  MS-DOS | Floppy Disk    | vB2.3<br>vB2.6<br>vB2.8<br>vF3.1<br>vF3.2<br>Ultima VI<br>GOG edition |
 | Secret Missions 2                       |  MS-DOS | Floppy Disk    | vB2.3<br>vB2.6<br>vB2.8<br>vF3.1<br>vF3.2<br>Ultima VI<br>GOG edition|
-| Secret Missions 2 (Deluxe Edition)      |  MS-DOS | Floppy Disk    | vB2.3<br>vB2.6<br>vB2.8<br>vF3.1<br>vF3.2<br>Ultima VI<br>GOG edition |
-|Secret Missions for the Kilrathi Saga| Windows | Download||
+|Secret Missions for the Kilrathi Saga| Windows | Download| Kilrathi Saga |
 | Rolling Demo                            |  MS-DOS | Floppy Disk    | 
 
