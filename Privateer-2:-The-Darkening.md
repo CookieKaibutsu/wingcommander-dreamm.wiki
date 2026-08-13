@@ -1,4 +1,4 @@
-This game was available for MS-DOS and Windows, but only the MS-DOS versions currently work in DREAMM.
+This game was available for MS-DOS and Windows.
 
 
 | Release | OS |  Notes |
@@ -9,5 +9,5 @@ This game was available for MS-DOS and Windows, but only the MS-DOS versions cur
 | 16.0esp (Spanish)                   |  Dos|  |
 | 16.0 (German)                   |  Dos|  |
 | 17.0e (Buffalo Wings) Patch for 16.0 (English)                   |  Dos|  |
-| Deluxe Edition (English)                   |  Windows|  Not working. |
+| Deluxe Edition (English)                   |  Windows|   |
 | Time-limited demo for DOS (English)         |  Dos|  |
