@@ -24,24 +24,24 @@ Due to technical difficulties, it is not supported at this time. Please use the 
 
 | Release | OS | Media | Notes |
 |     :---                                |     :---      |          :--- | :--- |
-| vB2.3                                   |  MS-DOS | Floppy Disk    | The Tandy graphics have corrupt text.|
-| vB2.6                                   |  MS-DOS | Floppy Disk    |  |
-| vB2.8                                   |  MS-DOS | Floppy Disk    |  |
-| vF3.1                                   |  MS-DOS | Floppy Disk    |  |
-| vF3.2 (Italy)                           |  MS-DOS | Floppy Disk    |  |
-| Deluxe Edition (VF3.1)                  |  MS-DOS | Floppy Disk    | Includes the two secret mission packs. |
-| Deluxe CD                               |  MS-DOS | CD    | Includes the two secret mission packs and the VGA, EGA, and Tandy graphics files. |
-| Wing Commander & Ultima VI              |  MS-DOS | CD    | No secret missions. VGA, EGA, and Tandy graphics files included. |
-| Wing Commander I and II                 |  MS-DOS | CD    | Includes the two secret mission packs. VGA only.|
-| Velocity Mile High Club 8               |  MS-DOS | CD    | No secret missions. VGA only. |
+| vB2.3                                   |  DOS | Floppy Disk    | The Tandy graphics have corrupt text.|
+| vB2.6                                   |  DOS | Floppy Disk    |  |
+| vB2.8                                   |  DOS | Floppy Disk    |  |
+| vF3.1                                   |  DOS | Floppy Disk    |  |
+| vF3.2 (Italy)                           |  DOS | Floppy Disk    |  |
+| Deluxe Edition (vF3.1)                  |  DOS | Floppy Disk    | Includes the two secret mission packs. |
+| Deluxe CD                               |  DOS | CD    | Includes the two secret mission packs and the VGA, EGA, and Tandy graphics files. |
+| Wing Commander & Ultima VI              |  DOS | CD    | No secret missions. VGA, EGA, and Tandy graphics files included. |
+| Wing Commander I and II                 |  DOS | CD    | Includes the two secret mission packs. VGA only.|
+| Velocity Mile High Club 8               |  DOS | CD    | No secret missions. VGA only. |
 | The Kilrathi Saga                       |  Windows | CD    | VGA only. |
-| GOG edition                       |  MS-DOS | Download    | No secret missions. VGA only.|
+| GOG release                       |  DOS | Download    | No secret missions. VGA only.|
 
 Addons and Demos
 | Release | OS | Media | Supported versions |
 |     :---                                       |     :---      |          :--- | :--- |
-| Secret Missions                         |  MS-DOS | Floppy Disk    | vB2.3<br>vB2.6<br>vB2.8<br>vF3.1<br>vF3.2<br>Ultima VI<br>GOG edition |
-| Secret Missions 2: Crusade              |  MS-DOS | Floppy Disk    | vB2.3<br>vB2.6<br>vB2.8<br>vF3.1<br>vF3.2<br>Ultima VI<br>GOG edition|
+| Secret Missions                         |  DOS | Floppy Disk    | vB2.3<br>vB2.6<br>vB2.8<br>vF3.1<br>vF3.2<br>Ultima VI<br>GOG edition |
+| Secret Missions 2: Crusade              |  DOS | Floppy Disk    | vB2.3<br>vB2.6<br>vB2.8<br>vF3.1<br>vF3.2<br>Ultima VI<br>GOG edition|
 |Secret Missions for the Kilrathi Saga| Windows | Download| Kilrathi Saga |
-| Rolling Demo                            |  MS-DOS | Floppy Disk    | 
+| Non-interactive Demo                            |  MS-DOS | Floppy Disk    | 
 
