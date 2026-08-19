@@ -17,7 +17,7 @@ Most of the versions on CD include only VGA graphics, and there is no installati
 
 ### Recommendations
 
-The Deluxe CD is the recommended MS-DOS release as it includes the special operations and the speech pack.  
+The Deluxe CD is the recommended MS-DOS release as it includes Special Operations, Special Operations 2, and the Speech Accessory Pack.  
 The Kilrathi Saga is a five-CD compilation for Windows that includes Wing Commander, Wing Commander II, and Wing Commander III. The first two games are both included on Disc 1.  
 
 ### Limitations
@@ -32,9 +32,9 @@ The Speech Accessory Pack cannot be installed using the original disk, but the e
 | EGA, unpacked|  MS-DOS |   Floppy Disk||
 | VGA, packed|  MS-DOS |   Floppy Disk||
 | EGA, packed|  MS-DOS |   Floppy Disk||
-| Deluxe CD                          |  MS-DOS | CD    | Includes the two Special Operations add-ons and the Speech Pack. The graphics files (VGA only) have been unpacked. |
+| Deluxe CD                          |  MS-DOS | CD    | Includes Special Operations, Special Operations 2, and the Speech Accessory Pack. The graphics files (VGA only) have been unpacked. |
 | Wing Commander I and II            |  MS-DOS | CD    | This is the same version as the above Deluxe CD. |
-| Compilation with Ultima Underworld: The Stygian Abyss   |  MS-DOS | CD    | Does not include the two Special Operations add-ons nor the Speech Pack. Includes the EGA graphics. |
+| Compilation with Ultima Underworld: The Stygian Abyss   |  MS-DOS | CD    | Does not include the two Special Operations add-ons nor the Speech Accessory Pack. Includes the EGA graphics. |
 | The Kilrathi Saga                     |  Windows| CD    |  |
 
 Addons and Demos
@@ -52,5 +52,5 @@ Addons and Demos
 | Special Operations 2, EGA, unpacked|  MS-DOS |   Floppy Disk||
 | Special Operations 2, EGA, packed|  MS-DOS |   Floppy Disk||
 | Special Operations and Special Operations 2 for the Kilrathi Saga|  Windows | Download | |
-| Speech Accessory Pack                    |  MS-DOS | Expanded files only    | The files are compressed on floppy disk. |
-| Rolling Demo                         |  MS-DOS | Floppy Disk    |  |
+| Speech Accessory Pack                    |  MS-DOS | Floppy Disk   | Expanded files only. The files are compressed on floppy disk. |
+| Non-interactive Demo                         |  MS-DOS | Floppy Disk    |  |
