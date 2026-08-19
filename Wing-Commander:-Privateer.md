@@ -9,8 +9,9 @@ It is therefore recommended that you use the AdLib sound option.
 
 | Release | Media |  Notes |
 |     :---              |     :---      |          :--- |
-First release     |  Floppy Disk    |  |
-First release     |  CD|   |
-Righteous Fire    |  Floppy Disk    |  |
-Righteous Fire        |  CD|   |
-Speech Pack    |  Floppy Disk    |   |
+|First release     |  Floppy Disk    |  |
+|First release     |  CD|   |
+|GOG installer    |  CD|   |
+|Righteous Fire    |  Floppy Disk    |  |
+|Righteous Fire        |  CD|   |
+|Speech Pack    |  Floppy Disk    |   |
