@@ -2,5 +2,10 @@ This game, released on three CDs, does not yet work in DREAMM.
 
 | Release | OS |  Notes |
 |     :---              |     :---      |          :--- |
-First release (English)     |  Windows    | Not working. |
-Gold version (English)     |  Windows|  Not working. |
+|English     |  Windows    | Not working |
+|English (Gold edition)     |  Windows|  Not working |
+|German  |  Windows|  Not working |
+|Italian  |  Windows|  Not working |
+|Spanish  |  Windows|  Not working |
+|Chinese  |  Windows|  Not working |
+|Demo  |  Windows|  Not working |
