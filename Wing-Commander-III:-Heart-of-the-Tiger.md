@@ -4,13 +4,16 @@ This game was released on four CDs.
 
 | Release | OS | Notes |
 |     :---              |     :---      |          :--- |
-| English, French, and German version    |  Dos| Not working. |
-| Spanish version                        |  Dos|  Not working. |
+| English version    |  DOS| Not working |
+|English installer (GOG) |  DOS| Not working |
+| French version    |  DOS| Not working |
+| German version    |  DOS| Not working |
+| Spanish version                        |  DOS|  Not working |
 | The Kilrathi Saga                      |  Windows|  |
 | Japanese version                       |  Windows|  |
 
 Demos
 | Release | OS |  Notes |
 |     :---              |     :---      |           :--- |
-| English Demo    |  Dos|  Not working. |
-| Japanese Demo    |  Dos|     Not working. |
+| English Demo    |  DOS|  Not working |
+| Japanese Demo    |  DOS|     Not working |
