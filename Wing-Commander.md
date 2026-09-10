@@ -1,4 +1,4 @@
-Please see the [beginner's guide](https://github.com/CookieKaibutsu/wingcommander-dreamm/wiki/A-Beginner's-Guide-to-adding-Wing-Commander-to-DREAMM) for more details on adding Wing Commander to DREAMM.
+Please see the [beginner's guide](https://github.com/CookieKaibutsu/wingcommander-dreamm/wiki/A-Beginner%E2%80%99s-Guide-to-adding-Wing-Commander-to-DREAMM) for more details on adding Wing Commander to DREAMM.
 
 ### Features  
 It is possible to have multiple releases of the game installed at the same time.  
