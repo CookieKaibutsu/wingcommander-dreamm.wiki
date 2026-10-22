@@ -2,16 +2,16 @@ Strike Commander is included in this pack as a bonus.
 
 This game was only available for MS-DOS.  
 
-The CD release works well, with both addons available.  
+The (non-Japan) CD release works well, with both addons available.  
 
-The floppy disk version has severe problems.  
-It cannot be installed from disk, speech is garbled, and adding the speech accessory pack and Tactical Operations fails.  
-It is possible to add the addons' files if you happen to have them already expanded.
+The floppy disk version cannot be installed from disk.
 
 | Release | Media | Notes|
 |     :---        |     :---     |:---|
-F1.4     |  Floppy Disk    |Playable but with problems |
+F1.4     |  Floppy Disk    |
 CD edition     |  CD| |
+Japanese release |  CD| |Not working
+Japanese Plus CD |  CD| |Not working
 Speech Accessory Pack     |  Floppy Disk| |
 Tactical Operations        |  Floppy Disk |  |
 
