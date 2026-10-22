@@ -4,6 +4,7 @@ This game, released on three CDs, does not yet work in DREAMM.
 |     :---              |     :---      |          :--- |
 |English     |  Windows    | Not working |
 |English (Gold edition)     |  Windows|  Not working |
+|French  |  Windows|  Not working |
 |German  |  Windows|  Not working |
 |Italian  |  Windows|  Not working |
 |Spanish  |  Windows|  Not working |
