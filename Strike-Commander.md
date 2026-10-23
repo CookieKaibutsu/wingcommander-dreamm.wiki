@@ -1,5 +1,3 @@
-Strike Commander is included in this pack as a bonus.
-
 This game was only available for MS-DOS.  
 
 The (non-Japan) CD release works well, with both addons available.  
