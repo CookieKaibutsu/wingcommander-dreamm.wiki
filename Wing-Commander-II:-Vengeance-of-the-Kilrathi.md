@@ -4,10 +4,11 @@ Please see the entry for Wing Commander as much of the same applies to Wing Comm
 
 It is possible to have multiple releases of the game installed at the same time.  
 Furthermore, if you upgrade a version with a Special Operations pack, you can reinstall the original game by itself.  
-The Special Operations and Special Operations 2 packs for both the MS-DOS releases and the Kilrathi Saga (Windows) version can be installed.  
+The Special Operations and Special Operations 2 packs for both the MS-DOS releases and the Kilrathi Saga (Windows) version can be installed.
+The Speech Accessory Pack can be added to the DOS versions (excluding the French version).  
 The ability to transfer pilots from the original game to the Special Operations has also been added.  
 It is possible to edit the insults if the Special Operations packs have been installed.  
-The German-language version is supported.  
+The German-language and French-language versions are supported.  
 
 ### Graphics Modes
 
@@ -23,7 +24,6 @@ The Kilrathi Saga is a five-CD compilation for Windows that includes Wing Comman
 ### Limitations
 
 You cannot install the exact same game twice in different directories like on a real computer.  
-The Speech Accessory Pack cannot be installed using the original disk, but the expanded files it creates can be added.
 
 
 | Game | OS | Media | Notes |
@@ -34,8 +34,11 @@ The Speech Accessory Pack cannot be installed using the original disk, but the e
 | EGA, packed|  MS-DOS |   Floppy Disk||
 | Deluxe CD                          |  MS-DOS | CD    | Includes Special Operations, Special Operations 2, and the Speech Accessory Pack. The graphics files (VGA only) have been unpacked. |
 | Wing Commander I and II            |  MS-DOS | CD    | This is the same version as the above Deluxe CD. |
-| Compilation with Ultima Underworld: The Stygian Abyss   |  MS-DOS | CD    | Does not include the two Special Operations add-ons nor the Speech Accessory Pack. Includes the EGA graphics. |
+| Compilation with Ultima Underworld: The Stygian Abyss   |  MS-DOS | CD    | Does not include either the two Special Operations add-ons nor the Speech Accessory Pack. Includes the EGA graphics. |
 | The Kilrathi Saga                     |  Windows| CD    |  |
+| GOG release                             |  DOS | Download    | This is same as the Deluxe CD version.|
+| 35th Anniversary (GOG & Steam)          |  DOS | Download    | This is same as the Deluxe CD version.|
+| 35th Anniversary (GOG & Steam)          |  Windows | Download    | This is the Kilrathi Saga version. Includes both Special Operations addons.|
 
 Addons and Demos
 
@@ -52,5 +55,5 @@ Addons and Demos
 | Special Operations 2, EGA, unpacked|  MS-DOS |   Floppy Disk||
 | Special Operations 2, EGA, packed|  MS-DOS |   Floppy Disk||
 | Special Operations and Special Operations 2 for the Kilrathi Saga|  Windows | Download | |
-| Speech Accessory Pack                    |  MS-DOS | Floppy Disk   | Expanded files only. The files are compressed on floppy disk. |
+| Speech Accessory Pack                    |  MS-DOS | Floppy Disk   | You can either add the files directly or run the installer if using disks. |
 | Non-interactive Demo                         |  MS-DOS | Floppy Disk    |  |
