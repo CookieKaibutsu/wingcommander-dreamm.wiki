@@ -29,7 +29,7 @@ Due to technical difficulties, it is not supported at this time. Please use the 
 | vB2.8                                   |  DOS | Floppy Disk    |  |
 | vF3.1                                   |  DOS | Floppy Disk    |  |
 | vF3.2 (Italy)                           |  DOS | Floppy Disk    |  |
-| Deluxe Edition (vF3.1)                  |  DOS | Floppy Disk    | Includes the two secret mission packs, but only the first can be installed. |
+| Deluxe Edition (vF3.1)                  |  DOS | Floppy Disk    | Includes the two secret mission packs, but only the first can be installed from disk. To use the Deluxe Edition as published, install it elsewhere and then add it to DREAMM. |
 | Deluxe CD                               |  DOS | CD    | Includes the two secret mission packs and the VGA, EGA, and Tandy graphics files. |
 | Wing Commander & Ultima VI              |  DOS | CD    | No secret missions. VGA, EGA, and Tandy graphics files included. |
 | Wing Commander I and II                 |  DOS | CD    | Includes the two secret mission packs. VGA only.|
