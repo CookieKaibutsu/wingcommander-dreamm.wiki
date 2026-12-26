@@ -35,13 +35,15 @@ Due to technical difficulties, it is not supported at this time. Please use the 
 | Wing Commander I and II                 |  DOS | CD    | Includes the two secret mission packs. VGA only.|
 | Velocity Mile High Club 8               |  DOS | CD    | No secret missions. VGA only. |
 | The Kilrathi Saga                       |  Windows | CD    | VGA only. |
-| GOG release                       |  DOS | Download    | No secret missions. VGA only.|
+| GOG release                             |  DOS | Download    | No secret missions. VGA only.|
+| 35th Anniversary (GOG & Steam)          |  DOS | Download    | VGA only. The new modifications, etc. are not available in DREAMM|
+| 35th Anniversary (GOG & Steam)          |  Windows | Download    | This is the Kilrathi Saga version|
 
 Addons and Demos
 | Release | OS | Media | Supported versions |
 |     :---                                       |     :---      |          :--- | :--- |
 | Secret Missions                         |  DOS | Floppy Disk    | vB2.3<br>vB2.6<br>vB2.8<br>vF3.1<br>vF3.2<br>Ultima VI<br>GOG edition |
 | Secret Missions 2: Crusade              |  DOS | Floppy Disk    | vB2.3<br>vB2.6<br>vB2.8<br>vF3.1<br>vF3.2<br>Ultima VI<br>GOG edition|
-|Secret Missions for the Kilrathi Saga| Windows | Download| Kilrathi Saga |
+| Secret Missions for the Kilrathi Saga| Windows | Download| Kilrathi Saga |
 | Non-interactive Demo                            |  MS-DOS | Floppy Disk    | 
 
